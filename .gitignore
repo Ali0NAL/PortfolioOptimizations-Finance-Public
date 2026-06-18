@@ -1,0 +1,27 @@
+# MATLAB
+*.asv
+*.m~
+*.slxc
+
+# Generated outputs
+Data/OutputData/
+OutputData/
+*.fig
+
+# Python / local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Archives and temporary files
+*.zip
+*.rar
+*.tmp
+*.bak
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
