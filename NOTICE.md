@@ -1,13 +1,14 @@
-# Notice
+# Bildirim
 
-This repository is shared publicly only so that the academic project can be
-reviewed transparently.
+Bu depo, akademik projenin seffaf bicimde incelenebilmesi icin herkese acik
+paylasilmistir.
 
-The source code, datasets, documentation, and related materials are protected by
-copyright. Public visibility is not permission to copy, reuse, republish, or
-submit this work as another person's work.
+Kaynak kodlar, veri setleri, dokumantasyon ve ilgili tum materyaller telif
+hakkı korumasi altindadir. Deponun herkese acik olmasi; bu calismanin
+kopyalanmasi, yeniden kullanilmasi, baska bir yerde yayinlanmasi veya baska
+bir kisinin calismasi gibi sunulmasi icin izin verildigi anlamina gelmez.
 
-If you cite or discuss this project, attribution must be given to the original
-author:
+Bu projeden alinti yapilirsa veya proje tartisilirse orijinal yazara atif
+yapilmalidir:
 
 Ali Onal, Portfolio Optimizations - Finance, 2026.

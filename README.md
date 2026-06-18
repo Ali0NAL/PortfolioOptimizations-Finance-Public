@@ -1,34 +1,37 @@
 # Portfolio Optimizations - Finance
 
-This repository contains MATLAB datasets and MATLAB implementations used for
-portfolio optimization experiments.
+Bu depo, portfoy optimizasyonu deneylerinde kullanilan MATLAB veri dosyalarini
+ve MATLAB algoritma kodlarini icermektedir.
 
-## Scope
+## Kapsam
 
-Included:
+Dahil edilenler:
 
-- `Data/MatlabData`: Excel datasets used by the MATLAB scripts.
-- `Scripts/MatlabScript`: MATLAB implementations of optimization algorithms.
-- `Algoritmalar.jpg`: reference image used in the original project notes.
+- `Data/MatlabData`: MATLAB scriptleri tarafindan kullanilan Excel veri dosyalari.
+- `Scripts/MatlabScript`: Optimizasyon algoritmalarinin MATLAB uygulamalari.
+- `Algoritmalar.jpg`: Orijinal proje notlarinda kullanilan referans gorsel.
 
-Excluded:
+Dahil edilmeyenler:
 
-- Generated output workbooks.
-- Old experiment folders.
-- Python trial scripts.
-- Compressed archives and temporary files.
+- Uretilmis cikti Excel dosyalari.
+- Eski deney klasorleri.
+- Python deneme scriptleri.
+- Sıkıştırılmış arsivler ve gecici dosyalar.
 
-## Important License Notice
+## Onemli Lisans Bildirimi
 
-This repository is public for academic review and transparency only.
+Bu depo yalnizca akademik inceleme ve seffaflik amaciyla herkese acik
+paylasilmistir.
 
-The code and datasets are not open source. Copying, redistributing,
-republishing, sublicensing, selling, or using this work in another project is
-not permitted without prior written permission from the copyright holder.
+Kodlar ve veri setleri acik kaynak degildir. Telif hakki sahibinden onceden
+yazili izin alinmadan bu calismanin kopyalanmasi, yeniden dagitilmasi, baska
+bir yerde yayinlanmasi, alt lisans verilmesi, satilmasi veya baska bir projede
+kullanilmasi yasaktir.
 
-See `LICENSE` and `NOTICE.md` before using any file in this repository.
+Bu depodaki herhangi bir dosyayi kullanmadan once `LICENSE` ve `NOTICE.md`
+dosyalarini okuyunuz.
 
-## Project Structure
+## Proje Yapisi
 
 ```text
 Data/
@@ -63,28 +66,31 @@ Scripts/
     TS.m
 ```
 
-## How To Run
+## Nasil Calistirilir
 
-1. Open MATLAB.
-2. Set the MATLAB current folder to the repository root.
-3. Open a script from `Scripts/MatlabScript`.
-4. Run the selected `.m` file.
+1. MATLAB'i acin.
+2. MATLAB current folder ayarini depo kok dizinine getirin.
+3. `Scripts/MatlabScript` klasorunden calistirilacak scripti acin.
+4. Secilen `.m` dosyasini calistirin.
 
-The scripts read Excel files from `Data/MatlabData` and write result workbooks
-according to the output path defined inside each MATLAB script.
+Scriptler verileri `Data/MatlabData` klasorundeki Excel dosyalarindan okur ve
+sonuc Excel dosyalarini her MATLAB scriptinin icinde tanimlanan cikti yoluna
+yazar.
 
-## Notes
+## Notlar
 
-- The optimization algorithms use randomized initialization and randomized
-  update steps. Results can differ between runs unless a fixed random seed is
-  added.
-- The provided scripts are research/academic experiment scripts, not a packaged
-  production library.
-- Some scripts contain hard-coded dataset paths, sheet names, and output paths.
+- Optimizasyon algoritmalari rastgele baslangic ve rastgele guncelleme
+  adimlari kullanir. Sabit bir rastgelelik tohumu eklenmedigi surece sonuclar
+  farkli calistirmalarda degisebilir.
+- Bu scriptler arastirma/akademik deney amacli hazirlanmistir; paketlenmis bir
+  uretim kutuphanesi degildir.
+- Bazi scriptlerde veri yolu, sayfa adi ve cikti yolu sabit olarak kod icinde
+  tanimlanmistir.
 
-## Algorithms
+## Algoritmalar
 
-The MATLAB scripts include implementations or experiment variants for:
+MATLAB scriptleri asagidaki algoritmalar icin uygulama veya deney varyantlari
+icerir:
 
 ABC, BA, BBBC, BBO, BH, CBO, CFO, DA, DE, ES, FA, GbSA, GE, GP, GSA, GWO, HS,
-ICA, PBIL, PSO, SA, SBA, TLBO, and TS.
+ICA, PBIL, PSO, SA, SBA, TLBO ve TS.

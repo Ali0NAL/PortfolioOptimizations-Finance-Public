@@ -1,33 +1,35 @@
-Proprietary Academic Review License
+Ozel Akademik Inceleme Lisansi
 
-Copyright (c) 2026 Ali Onal. All rights reserved.
+Copyright (c) 2026 Ali Onal. Tum haklari saklidir.
 
-This repository and all files contained in it are provided for academic review,
-course evaluation, and transparency purposes only.
+Bu depo ve depo icindeki tum dosyalar yalnizca akademik inceleme, ders
+degerlendirmesi ve seffaflik amaciyla sunulmustur.
 
-Permission is granted to view the repository and to run the code solely for
-academic evaluation of this project.
+Depoyu goruntuleme ve kodlari calistirma izni yalnizca bu projenin akademik
+degerlendirmesi icin verilmektedir.
 
-No other rights are granted.
+Bunun disinda herhangi bir hak verilmemektedir.
 
-Without prior written permission from the copyright holder, you may not:
+Telif hakki sahibinden onceden yazili izin alinmadan asagidaki eylemler
+yasaktir:
 
-- copy this work outside the normal technical operation of GitHub;
-- redistribute this work;
-- publish this work or any substantial part of it elsewhere;
-- modify and distribute modified versions;
-- sublicense this work;
-- sell this work;
-- use this work in another academic, commercial, or personal project;
-- claim authorship or ownership of this work;
-- remove or alter copyright, license, or attribution notices.
+- bu calismayi GitHub'in normal teknik isleyisi disinda kopyalamak;
+- bu calismayi yeniden dagitmak;
+- bu calismayi veya onemli bir bolumunu baska bir yerde yayinlamak;
+- degistirilmis surumleri dagitmak;
+- alt lisans vermek;
+- satmak;
+- baska bir akademik, ticari veya kisisel projede kullanmak;
+- yazarlik veya sahiplik iddiasinda bulunmak;
+- telif hakki, lisans veya atif bildirimlerini kaldirmak ya da degistirmek.
 
-Making this repository public does not make it open source. GitHub users may
-only use GitHub platform features as permitted by GitHub's Terms of Service.
-This license does not grant any additional open-source rights.
+Bu deponun herkese acik hale getirilmesi, calismanin acik kaynak oldugu
+anlamina gelmez. GitHub kullanicilari yalnizca GitHub Kullanim Sartlari'nin
+izin verdigi platform ozelliklerini kullanabilir. Bu lisans ek bir acik kaynak
+hakkı vermez.
 
-The work is provided "as is", without warranty of any kind, express or implied,
-including but not limited to warranties of correctness, fitness for a particular
-purpose, or noninfringement.
+Bu calisma "oldugu gibi" sunulmaktadir. Dogruluk, belirli bir amaca uygunluk
+veya hak ihlali bulunmadigi dahil olmak uzere acik ya da zimni hicbir garanti
+verilmez.
 
-For permission requests, contact the copyright holder.
+Izin talepleri icin telif hakki sahibiyle iletisime gecilmelidir.
