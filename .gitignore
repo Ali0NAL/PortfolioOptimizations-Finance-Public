@@ -4,8 +4,10 @@
 *.slxc
 
 # Generated outputs
-Data/OutputData/
-OutputData/
+Data/OutputData/**/*.xlsx
+Data/OutputData/**/*.xls
+OutputData/**/*.xlsx
+OutputData/**/*.xls
 *.fig
 
 # Python / local tooling
